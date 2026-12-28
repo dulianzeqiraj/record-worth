@@ -1,0 +1,4 @@
+name,file,layout,variable,place,time,time_format,value
+monthly means,levels.csv,rows,level,place,month,yyyy-mm,mean
+lowest readings,levels.csv,rows,lowest level,place,month,yyyy-mm,lowest
+highest readings,levels.csv,rows,highest level,place,month,yyyy-mm,highest

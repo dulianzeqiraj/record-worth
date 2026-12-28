@@ -1,0 +1,16 @@
+name,value
+month,1
+first_year,1992
+last_year,2021
+places_file,static/static_features_MW_1toMW_3207.csv
+place_column,MW_ID
+x_column,Easting (EPSG:3035)
+y_column,Northing (EPSG:3035)
+x_from,4199000
+x_to,4227000
+y_from,2937000
+y_to,2994000
+only,"HYRAUM_HD=31;Operator=Hessisches Landesamt für Naturschutz, Umwelt und Geologie (HLNUG)"
+more_places,reference_wells.csv
+most_cost,6
+forecast_year,2022

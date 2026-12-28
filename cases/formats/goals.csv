@@ -1,0 +1,3 @@
+user,place,variable,from,to,what
+towns,*,level,0,6,max
+nature,*,level,6,12,min

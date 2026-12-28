@@ -1,0 +1,2 @@
+name,file,layout,variable,place,time,time_format,value,factor,offset
+depth to water,depth.csv,rows,level,well,day,yyyy-mm-dd,depth to water (m),-1,height

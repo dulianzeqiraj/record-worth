@@ -1,0 +1,8 @@
+name,value
+month,4
+first_year,1992
+last_year,2022
+places_file,static/static_features_MW_1toMW_3207.csv
+place_column,MW_ID
+x_column,Easting (EPSG:3035)
+y_column,Northing (EPSG:3035)

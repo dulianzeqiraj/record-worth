@@ -1,0 +1,5 @@
+user,place,variable,from,to,what,limit
+water supply,official=yes,level,6,12,min,limit
+towns,CLC_18=1|2|3,level,0,6,max,
+farmers,CLC_18=12|18,level,3,9,mean,
+forest,CLC_18=23|24|25,level,3,9,mean,

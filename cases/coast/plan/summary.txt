@@ -1,0 +1,26 @@
+80 records can be planned for 3 users, judged with 100 members (years or runs).
+
+Error left after cross-validation, mean of the users (100%: forecast without records)
+Largest   own plan of      one network for all users, chosen by
+cost      every user   smallest sum   user served worst   the users one by one (combined)
+     1         10%            32%              33%                 79%
+     2         10%            19%              25%                 43%
+     3         10%            16%              17%                 10%
+     4          9%            15%              18%                 10%
+With own plans every user pays this cost, with a network for all they pay it together.
+
+Advised network: combined, 4 record(s), cost 4.
+  1  logger for one year, W13_13
+  2  logger for one year, W03_03
+  3  logger for one year, W05_09
+  4  logger for one year, W01_11
+The best plans of the single users cost 5 together.
+
+Test in which this choice was also repeated without each member (or tenth of the members):
+                       error removed   loss against the best own plan
+  water supply               79%             -2 +- 2%   loses little or nothing
+  farmers                    96%              0 +- 0%   loses little or nothing
+  nature                     93%              1 +- 1%   loses little or nothing
+  all users                                   0 +- 1%   loses little or nothing
+
+Sharing costs the users next to nothing.

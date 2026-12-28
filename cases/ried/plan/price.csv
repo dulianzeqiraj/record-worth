@@ -1,0 +1,19 @@
+plan,largest cost,records,apparent price,cross-validated price,standard error,statement
+"smallest sum",1,1,0.0226,0.0031,0.0307,not decided
+"smallest sum",2,2,0.0392,0.0631,0.0324,not decided
+"smallest sum",3,3,0.0198,-0.0028,0.0361,not decided
+"smallest sum",4,4,0.0112,-0.0331,0.0468,not decided
+"smallest sum",5,5,-0.0004,-0.1121,0.0597,not decided
+"smallest sum",6,6,0.0036,-0.0905,0.0833,not decided
+"best for the user served worst",1,1,0.0365,0.0924,0.0449,not decided
+"best for the user served worst",2,2,0.0326,0.1889,0.0579,cost shown
+"best for the user served worst",3,3,0.0278,0.1272,0.0624,not decided
+"best for the user served worst",4,4,0.0344,0.1238,0.0702,not decided
+"best for the user served worst",5,5,0.0379,0.1669,0.1151,not decided
+"best for the user served worst",6,6,0.0391,0.0944,0.1029,not decided
+"combined",1,1,0.3474,0.2568,0.1188,not decided
+"combined",2,2,0.2179,0.2349,0.0985,not decided
+"combined",3,3,0.1697,0.0869,0.0472,not decided
+"combined",4,4,0.1711,0.0189,0.0384,not decided
+"combined",5,5,0.1765,-0.0327,0.0465,not decided
+"combined",6,6,0.1836,-0.1044,0.0613,not decided

@@ -1,0 +1,25 @@
+plan,largest cost,step,record,place,x,y,total cost
+"water supply alone",4,1,"logger for one year, W05_09","W05_09",1187.5,2187.5,1
+"water supply alone",4,2,"logger for one year, W01_11","W01_11",187.5,2687.5,2
+"water supply alone",4,3,"logger for one year, W09_15","W09_15",2187.5,3687.5,3
+"water supply alone",4,4,"logger for one year, W05_05","W05_05",1187.5,1187.5,4
+"farmers alone",4,1,"logger for one year, W13_13","W13_13",3187.5,3187.5,1
+"farmers alone",4,2,"logger for one year, W05_01","W05_01",1187.5,187.5,2
+"farmers alone",4,3,"logger for one year, W01_07","W01_07",187.5,1687.5,3
+"farmers alone",4,4,"logger for one year, W07_11","W07_11",1687.5,2687.5,4
+"nature alone",4,1,"logger for one year, W03_03","W03_03",687.5,687.5,1
+"nature alone",4,2,"logger for one year, W01_05","W01_05",187.5,1187.5,2
+"nature alone",4,3,"logger for one year, W17_09","W17_09",4187.5,2187.5,3
+"nature alone",4,4,"logger for one year, W07_11","W07_11",1687.5,2687.5,4
+"smallest sum",4,1,"logger for one year, W05_05","W05_05",1187.5,1187.5,1
+"smallest sum",4,2,"logger for one year, W13_13","W13_13",3187.5,3187.5,2
+"smallest sum",4,3,"logger for one year, W01_03","W01_03",187.5,687.5,3
+"smallest sum",4,4,"logger for one year, W05_11","W05_11",1187.5,2687.5,4
+"best for the user served worst",4,1,"logger for one year, W07_05","W07_05",1687.5,1187.5,1
+"best for the user served worst",4,2,"logger for one year, W05_07","W05_07",1187.5,1687.5,2
+"best for the user served worst",4,3,"logger for one year, W09_15","W09_15",2187.5,3687.5,3
+"best for the user served worst",4,4,"logger for one year, W05_13","W05_13",1187.5,3187.5,4
+"combined",4,1,"logger for one year, W13_13","W13_13",3187.5,3187.5,1
+"combined",4,2,"logger for one year, W03_03","W03_03",687.5,687.5,2
+"combined",4,3,"logger for one year, W05_09","W05_09",1187.5,2187.5,3
+"combined",4,4,"logger for one year, W01_11","W01_11",187.5,2687.5,4

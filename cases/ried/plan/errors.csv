@@ -1,0 +1,169 @@
+plan,largest cost,records,user,apparent error,cross-validated error
+"water supply alone",1,1,"water supply",0.5004,0.5993
+"water supply alone",1,1,"towns",0.4333,0.4787
+"water supply alone",1,1,"farmers",0.5363,0.6306
+"water supply alone",1,1,"forest",0.6025,0.6712
+"water supply alone",2,2,"water supply",0.4147,0.5807
+"water supply alone",2,2,"towns",0.3692,0.4411
+"water supply alone",2,2,"farmers",0.4406,0.5990
+"water supply alone",2,2,"forest",0.4864,0.6089
+"water supply alone",3,3,"water supply",0.3540,0.5981
+"water supply alone",3,3,"towns",0.3116,0.4539
+"water supply alone",3,3,"farmers",0.3934,0.6011
+"water supply alone",3,3,"forest",0.3666,0.6001
+"water supply alone",4,4,"water supply",0.3051,0.5873
+"water supply alone",4,4,"towns",0.2991,0.4308
+"water supply alone",4,4,"farmers",0.3516,0.6070
+"water supply alone",4,4,"forest",0.2882,0.5057
+"water supply alone",5,5,"water supply",0.2731,0.6702
+"water supply alone",5,5,"towns",0.2142,0.4036
+"water supply alone",5,5,"farmers",0.3048,0.6420
+"water supply alone",5,5,"forest",0.2438,0.5658
+"water supply alone",6,6,"water supply",0.2256,0.7061
+"water supply alone",6,6,"towns",0.1881,0.3781
+"water supply alone",6,6,"farmers",0.2838,0.6695
+"water supply alone",6,6,"forest",0.2305,0.5679
+"towns alone",1,1,"water supply",0.5872,0.6790
+"towns alone",1,1,"towns",0.3717,0.4605
+"towns alone",1,1,"farmers",0.5790,0.6730
+"towns alone",1,1,"forest",0.6176,0.7025
+"towns alone",2,2,"water supply",0.4875,0.6291
+"towns alone",2,2,"towns",0.2701,0.3959
+"towns alone",2,2,"farmers",0.4895,0.6234
+"towns alone",2,2,"forest",0.4721,0.6091
+"towns alone",3,3,"water supply",0.4648,0.6473
+"towns alone",3,3,"towns",0.2360,0.3909
+"towns alone",3,3,"farmers",0.4658,0.6438
+"towns alone",3,3,"forest",0.3898,0.5884
+"towns alone",4,4,"water supply",0.4196,0.6558
+"towns alone",4,4,"towns",0.2111,0.4569
+"towns alone",4,4,"farmers",0.4120,0.7160
+"towns alone",4,4,"forest",0.3497,0.6437
+"towns alone",5,5,"water supply",0.3825,0.6631
+"towns alone",5,5,"towns",0.1879,0.5482
+"towns alone",5,5,"farmers",0.3853,0.8538
+"towns alone",5,5,"forest",0.3006,0.7566
+"towns alone",6,6,"water supply",0.3667,0.7347
+"towns alone",6,6,"towns",0.1641,0.6195
+"towns alone",6,6,"farmers",0.3692,0.9670
+"towns alone",6,6,"forest",0.2701,0.8363
+"farmers alone",1,1,"water supply",0.5004,0.5562
+"farmers alone",1,1,"towns",0.4333,0.4836
+"farmers alone",1,1,"farmers",0.5363,0.6059
+"farmers alone",1,1,"forest",0.6025,0.6658
+"farmers alone",2,2,"water supply",0.4157,0.4994
+"farmers alone",2,2,"towns",0.3655,0.4409
+"farmers alone",2,2,"farmers",0.4326,0.5265
+"farmers alone",2,2,"forest",0.4797,0.5733
+"farmers alone",3,3,"water supply",0.3834,0.5673
+"farmers alone",3,3,"towns",0.2971,0.4406
+"farmers alone",3,3,"farmers",0.3853,0.6018
+"farmers alone",3,3,"forest",0.4358,0.5894
+"farmers alone",4,4,"water supply",0.3455,0.6385
+"farmers alone",4,4,"towns",0.2718,0.4263
+"farmers alone",4,4,"farmers",0.3401,0.7159
+"farmers alone",4,4,"forest",0.3465,0.5919
+"farmers alone",5,5,"water supply",0.3025,0.7323
+"farmers alone",5,5,"towns",0.2430,0.4516
+"farmers alone",5,5,"farmers",0.3018,0.8126
+"farmers alone",5,5,"forest",0.2832,0.6625
+"farmers alone",6,6,"water supply",0.2901,0.8171
+"farmers alone",6,6,"towns",0.2189,0.4822
+"farmers alone",6,6,"farmers",0.2716,0.9346
+"farmers alone",6,6,"forest",0.2580,0.7420
+"forest alone",1,1,"water supply",0.5689,0.8697
+"forest alone",1,1,"towns",0.4655,0.8020
+"forest alone",1,1,"farmers",0.6089,0.8883
+"forest alone",1,1,"forest",0.5738,0.8709
+"forest alone",2,2,"water supply",0.4923,0.8026
+"forest alone",2,2,"towns",0.3905,0.7138
+"forest alone",2,2,"farmers",0.5258,0.8401
+"forest alone",2,2,"forest",0.4195,0.7082
+"forest alone",3,3,"water supply",0.4197,0.8053
+"forest alone",3,3,"towns",0.3193,0.7096
+"forest alone",3,3,"farmers",0.4194,0.8247
+"forest alone",3,3,"forest",0.3281,0.6235
+"forest alone",4,4,"water supply",0.4035,0.7653
+"forest alone",4,4,"towns",0.2677,0.6583
+"forest alone",4,4,"farmers",0.3855,0.7860
+"forest alone",4,4,"forest",0.2872,0.5648
+"forest alone",5,5,"water supply",0.3772,0.7393
+"forest alone",5,5,"towns",0.2250,0.5802
+"forest alone",5,5,"farmers",0.3669,0.7692
+"forest alone",5,5,"forest",0.2554,0.5463
+"forest alone",6,6,"water supply",0.3542,0.7389
+"forest alone",6,6,"towns",0.2198,0.4995
+"forest alone",6,6,"farmers",0.3404,0.7442
+"forest alone",6,6,"forest",0.2267,0.5333
+"smallest sum",1,1,"water supply",0.5004,0.6352
+"smallest sum",1,1,"towns",0.4333,0.5335
+"smallest sum",1,1,"farmers",0.5363,0.6727
+"smallest sum",1,1,"forest",0.6025,0.7077
+"smallest sum",2,2,"water supply",0.4157,0.6079
+"smallest sum",2,2,"towns",0.3655,0.5201
+"smallest sum",2,2,"farmers",0.4326,0.6540
+"smallest sum",2,2,"forest",0.4797,0.6817
+"smallest sum",3,3,"water supply",0.3659,0.5939
+"smallest sum",3,3,"towns",0.2908,0.4345
+"smallest sum",3,3,"farmers",0.3903,0.6245
+"smallest sum",3,3,"forest",0.3356,0.5502
+"smallest sum",4,4,"water supply",0.3177,0.5748
+"smallest sum",4,4,"towns",0.2586,0.4527
+"smallest sum",4,4,"farmers",0.3318,0.6343
+"smallest sum",4,4,"forest",0.2801,0.5307
+"smallest sum",5,5,"water supply",0.2897,0.5894
+"smallest sum",5,5,"towns",0.1831,0.3692
+"smallest sum",5,5,"farmers",0.3059,0.6688
+"smallest sum",5,5,"forest",0.2377,0.5014
+"smallest sum",6,6,"water supply",0.2542,0.6893
+"smallest sum",6,6,"towns",0.1735,0.4019
+"smallest sum",6,6,"farmers",0.2648,0.7703
+"smallest sum",6,6,"forest",0.2100,0.5703
+"best for the user served worst",1,1,"water supply",0.5206,0.7341
+"best for the user served worst",1,1,"towns",0.4535,0.6242
+"best for the user served worst",1,1,"farmers",0.5670,0.7815
+"best for the user served worst",1,1,"forest",0.5870,0.7664
+"best for the user served worst",2,2,"water supply",0.4373,0.7729
+"best for the user served worst",2,2,"towns",0.3116,0.5774
+"best for the user served worst",2,2,"farmers",0.4571,0.8415
+"best for the user served worst",2,2,"forest",0.4612,0.7753
+"best for the user served worst",3,3,"water supply",0.3746,0.7208
+"best for the user served worst",3,3,"towns",0.2764,0.5516
+"best for the user served worst",3,3,"farmers",0.3833,0.7797
+"best for the user served worst",3,3,"forest",0.3803,0.6708
+"best for the user served worst",4,4,"water supply",0.3425,0.7322
+"best for the user served worst",4,4,"towns",0.2583,0.5864
+"best for the user served worst",4,4,"farmers",0.3444,0.8149
+"best for the user served worst",4,4,"forest",0.3359,0.6865
+"best for the user served worst",5,5,"water supply",0.3145,0.8497
+"best for the user served worst",5,5,"towns",0.2478,0.6164
+"best for the user served worst",5,5,"farmers",0.3129,0.9824
+"best for the user served worst",5,5,"forest",0.2947,0.7967
+"best for the user served worst",6,6,"water supply",0.2709,0.8629
+"best for the user served worst",6,6,"towns",0.2393,0.5421
+"best for the user served worst",6,6,"farmers",0.2765,0.9665
+"best for the user served worst",6,6,"forest",0.2576,0.7996
+"combined",1,1,"water supply",1.0000,1.0345
+"combined",1,1,"towns",0.3717,0.4605
+"combined",1,1,"farmers",1.0000,1.0345
+"combined",1,1,"forest",1.0000,1.0345
+"combined",2,2,"water supply",0.5004,0.8820
+"combined",2,2,"towns",0.3717,0.4605
+"combined",2,2,"farmers",0.5363,0.8810
+"combined",2,2,"forest",1.0000,0.9276
+"combined",3,3,"water supply",0.5004,0.5993
+"combined",3,3,"towns",0.3717,0.4605
+"combined",3,3,"farmers",0.5363,0.6059
+"combined",3,3,"forest",0.5738,0.8960
+"combined",4,4,"water supply",0.5004,0.5993
+"combined",4,4,"towns",0.3717,0.4605
+"combined",4,4,"farmers",0.5363,0.6059
+"combined",4,4,"forest",0.4195,0.7349
+"combined",5,5,"water supply",0.5004,0.6378
+"combined",5,5,"towns",0.3717,0.4330
+"combined",5,5,"farmers",0.4326,0.6650
+"combined",5,5,"forest",0.4195,0.7108
+"combined",6,6,"water supply",0.5004,0.6395
+"combined",6,6,"towns",0.2701,0.4373
+"combined",6,6,"farmers",0.4326,0.6180
+"combined",6,6,"forest",0.4195,0.6811

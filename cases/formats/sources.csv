@@ -1,0 +1,2 @@
+name,file,layout,variable,place,time,time_format,value,flag,keep,factor,offset,separator
+one table,levels.csv,rows,level,code_bss,date_mesure,yyyy-mm-dd,niveau_nappe_eau,qualification,Correcte,,,semicolon

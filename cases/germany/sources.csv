@@ -1,0 +1,2 @@
+name,file,layout,variable,time,time_format,value,flag,keep
+GEMS-GER,dynamic/*.csv,file,level,#1,yyyy-mm-dd,GWL,GWL_flag,True

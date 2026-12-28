@@ -1,0 +1,2 @@
+name,place,variable,from,to,step,error,cost
+logger for one year,kind=logger,level,-12,0,month,0.02,1

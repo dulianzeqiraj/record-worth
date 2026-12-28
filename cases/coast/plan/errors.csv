@@ -1,0 +1,73 @@
+plan,largest cost,records,user,apparent error,cross-validated error
+"water supply alone",1,1,"water supply",0.1289,0.1992
+"water supply alone",1,1,"farmers",0.3119,0.4349
+"water supply alone",1,1,"nature",0.2092,0.3059
+"water supply alone",2,2,"water supply",0.0982,0.1808
+"water supply alone",2,2,"farmers",0.2411,0.4551
+"water supply alone",2,2,"nature",0.1695,0.3172
+"water supply alone",3,3,"water supply",0.0808,0.2041
+"water supply alone",3,3,"farmers",0.0724,0.1491
+"water supply alone",3,3,"nature",0.1242,0.2441
+"water supply alone",4,4,"water supply",0.0660,0.1765
+"water supply alone",4,4,"farmers",0.0629,0.1481
+"water supply alone",4,4,"nature",0.0573,0.1627
+"farmers alone",1,1,"water supply",0.5498,0.7685
+"farmers alone",1,1,"farmers",0.0253,0.0393
+"farmers alone",1,1,"nature",0.4277,0.6613
+"farmers alone",2,2,"water supply",0.2043,0.4044
+"farmers alone",2,2,"farmers",0.0194,0.0425
+"farmers alone",2,2,"nature",0.1160,0.3639
+"farmers alone",3,3,"water supply",0.1636,0.5012
+"farmers alone",3,3,"farmers",0.0153,0.0432
+"farmers alone",3,3,"nature",0.0907,0.4353
+"farmers alone",4,4,"water supply",0.1233,0.4691
+"farmers alone",4,4,"farmers",0.0132,0.0449
+"farmers alone",4,4,"nature",0.0751,0.4100
+"nature alone",1,1,"water supply",0.1809,0.2626
+"nature alone",1,1,"farmers",0.3209,0.4595
+"nature alone",1,1,"nature",0.0492,0.0707
+"nature alone",2,2,"water supply",0.1545,0.3004
+"nature alone",2,2,"farmers",0.2696,0.4927
+"nature alone",2,2,"nature",0.0334,0.0705
+"nature alone",3,3,"water supply",0.1516,0.3667
+"nature alone",3,3,"farmers",0.0324,0.0815
+"nature alone",3,3,"nature",0.0230,0.0515
+"nature alone",4,4,"water supply",0.1096,0.3193
+"nature alone",4,4,"farmers",0.0249,0.0688
+"nature alone",4,4,"nature",0.0189,0.0576
+"smallest sum",1,1,"water supply",0.1512,0.3389
+"smallest sum",1,1,"farmers",0.2838,0.4757
+"smallest sum",1,1,"nature",0.1062,0.1699
+"smallest sum",2,2,"water supply",0.1388,0.3808
+"smallest sum",2,2,"farmers",0.0204,0.0348
+"smallest sum",2,2,"nature",0.0797,0.1558
+"smallest sum",3,3,"water supply",0.1143,0.3120
+"smallest sum",3,3,"farmers",0.0170,0.0395
+"smallest sum",3,3,"nature",0.0459,0.1471
+"smallest sum",4,4,"water supply",0.0726,0.2861
+"smallest sum",4,4,"farmers",0.0153,0.0411
+"smallest sum",4,4,"nature",0.0419,0.1238
+"best for the user served worst",1,1,"water supply",0.2124,0.3453
+"best for the user served worst",1,1,"farmers",0.2405,0.3475
+"best for the user served worst",1,1,"nature",0.1969,0.3052
+"best for the user served worst",2,2,"water supply",0.1206,0.2209
+"best for the user served worst",2,2,"farmers",0.1519,0.3144
+"best for the user served worst",2,2,"nature",0.1199,0.2102
+"best for the user served worst",3,3,"water supply",0.0990,0.2031
+"best for the user served worst",3,3,"farmers",0.0723,0.1626
+"best for the user served worst",3,3,"nature",0.0846,0.1496
+"best for the user served worst",4,4,"water supply",0.0721,0.2015
+"best for the user served worst",4,4,"farmers",0.0668,0.1761
+"best for the user served worst",4,4,"nature",0.0738,0.1635
+"combined",1,1,"water supply",1.0000,0.9590
+"combined",1,1,"farmers",0.0253,0.4562
+"combined",1,1,"nature",1.0000,0.9672
+"combined",2,2,"water supply",1.0000,0.9590
+"combined",2,2,"farmers",0.0253,0.2874
+"combined",2,2,"nature",0.0492,0.0707
+"combined",3,3,"water supply",0.1289,0.1992
+"combined",3,3,"farmers",0.0253,0.0393
+"combined",3,3,"nature",0.0492,0.0707
+"combined",4,4,"water supply",0.0982,0.1808
+"combined",4,4,"farmers",0.0253,0.0393
+"combined",4,4,"nature",0.0492,0.0707

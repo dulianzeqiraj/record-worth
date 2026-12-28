@@ -1,0 +1,4 @@
+# LF line endings on every system, so that the SHA-256 values in notes stay valid
+* text=auto eol=lf
+*.png binary
+*.mat binary

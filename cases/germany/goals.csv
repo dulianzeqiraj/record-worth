@@ -1,0 +1,4 @@
+user,place,variable,from,to,what
+towns,*,level,0,6,max
+farmers,*,level,2,5,mean
+nature,*,level,3,9,min

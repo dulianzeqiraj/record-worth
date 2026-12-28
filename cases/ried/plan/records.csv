@@ -1,0 +1,43 @@
+plan,largest cost,step,record,place,x,y,total cost
+"water supply alone",6,1,"level of December, MW_1682","MW_1682",4213152.272346697,2959477.171703869,1
+"water supply alone",6,2,"level of December, MW_1735","MW_1735",4215625.105301296,2949993.797808981,2
+"water supply alone",6,3,"level of December, MW_1607","MW_1607",4223093.795588978,2986920.0321319504,3
+"water supply alone",6,4,"level of December, MW_1543","MW_1543",4221938.196758517,2989445.888709513,4
+"water supply alone",6,5,"level of December, MW_1660","MW_1660",4219954.570450127,2975833.7812726675,5
+"water supply alone",6,6,"level of December, MW_1605","MW_1605",4224460.3564633485,2985131.5053373952,6
+"towns alone",6,1,"level of December, MW_1670","MW_1670",4211931.9236390535,2959464.229261349,1
+"towns alone",6,2,"level of December, MW_1749","MW_1749",4216413.096845722,2953523.214513702,2
+"towns alone",6,3,"level of December, MW_1607","MW_1607",4223093.795588978,2986920.0321319504,3
+"towns alone",6,4,"level of December, MW_1685","MW_1685",4215797.358535152,2962040.729383639,4
+"towns alone",6,5,"level of December, MW_1554","MW_1554",4222583.077129383,2993487.66825568,5
+"towns alone",6,6,"level of December, MW_1658","MW_1658",4220232.521443591,2974259.3649265096,6
+"farmers alone",6,1,"level of December, MW_1682","MW_1682",4213152.272346697,2959477.171703869,1
+"farmers alone",6,2,"level of December, MW_1724","MW_1724",4217246.692839212,2946391.281545775,2
+"farmers alone",6,3,"level of December, MW_1592","MW_1592",4214448.73914257,2979938.9950798764,3
+"farmers alone",6,4,"level of December, MW_1596","MW_1596",4218890.808072783,2982277.877826738,4
+"farmers alone",6,5,"level of December, MW_1728","MW_1728",4213867.687798066,2947958.273708516,5
+"farmers alone",6,6,"level of December, MW_1734","MW_1734",4219857.424051978,2949375.451988188,6
+"forest alone",6,1,"level of December, MW_1734","MW_1734",4219857.424051978,2949375.451988188,1
+"forest alone",6,2,"level of December, MW_1573","MW_1573",4206211.041063452,2982601.395927792,2
+"forest alone",6,3,"level of December, MW_1541","MW_1541",4222177.643932419,2988653.287502618,3
+"forest alone",6,4,"level of December, MW_1744","MW_1744",4216320.853723641,2951873.902924559,4
+"forest alone",6,5,"level of December, MW_1658","MW_1658",4220232.521443591,2974259.3649265096,5
+"forest alone",6,6,"level of December, MW_1715","MW_1715",4218643.463620731,2945342.7349646217,6
+"smallest sum",6,1,"level of December, MW_1682","MW_1682",4213152.272346697,2959477.171703869,1
+"smallest sum",6,2,"level of December, MW_1724","MW_1724",4217246.692839212,2946391.281545775,2
+"smallest sum",6,3,"level of December, MW_1607","MW_1607",4223093.795588978,2986920.0321319504,3
+"smallest sum",6,4,"level of December, MW_1541","MW_1541",4222177.643932419,2988653.287502618,4
+"smallest sum",6,5,"level of December, MW_1658","MW_1658",4220232.521443591,2974259.3649265096,5
+"smallest sum",6,6,"level of December, MW_1750","MW_1750",4219233.292061578,2953484.4587906683,6
+"best for the user served worst",6,1,"level of December, MW_1667","MW_1667",4212145.287343107,2956031.7938375017,1
+"best for the user served worst",6,2,"level of December, MW_1642","MW_1642",4212766.091147815,2970912.690694174,2
+"best for the user served worst",6,3,"level of December, MW_1697","MW_1697",4209564.824976215,2947097.419747832,3
+"best for the user served worst",6,4,"level of December, MW_1728","MW_1728",4213867.687798066,2947958.273708516,4
+"best for the user served worst",6,5,"level of December, MW_1730","MW_1730",4216417.464502094,2948643.451597955,5
+"best for the user served worst",6,6,"level of December, MW_1724","MW_1724",4217246.692839212,2946391.281545775,6
+"combined",6,1,"level of December, MW_1670","MW_1670",4211931.9236390535,2959464.229261349,1
+"combined",6,2,"level of December, MW_1682","MW_1682",4213152.272346697,2959477.171703869,2
+"combined",6,3,"level of December, MW_1734","MW_1734",4219857.424051978,2949375.451988188,3
+"combined",6,4,"level of December, MW_1573","MW_1573",4206211.041063452,2982601.395927792,4
+"combined",6,5,"level of December, MW_1724","MW_1724",4217246.692839212,2946391.281545775,5
+"combined",6,6,"level of December, MW_1749","MW_1749",4216413.096845722,2953523.214513702,6

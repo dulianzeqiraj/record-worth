@@ -1,0 +1,4 @@
+user,place,variable,from,to,what
+water supply,wellfield,outlook,0,1,mean
+farmers,fields,outlook,0,1,mean
+nature,wetland,outlook,0,1,mean
